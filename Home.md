@@ -6,4 +6,4 @@ The dance floor will be a flashing floor, capable of changing colors following a
 
 Interested in finding out more? Check out the [proposed system and how it works!](https://github.com/ttam184/Dance-Floor/wiki/System-Proposal)
 
-Want to know what you would need to build the system and how much it would cost? [Click here!](https://github.com/ttam184/Dance-Floor/wiki/System-Proposal)
+Want to know what you would need to build the system and how much it would cost? [Click here!](https://github.com/ttam184/Dance-Floor/wiki/Components-and-Cost)
